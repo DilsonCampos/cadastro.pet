@@ -3,6 +3,9 @@ Cadastrar animais
 
 ## Estrutura de Pastas do Projeto
 
+## 📁 Estrutura do Projeto
+
+```text
 pet-database/
 ├── docs/
 │   ├── mer_diagrama.md          # Modelo Entidade-Relacionamento (diagrama e cardinalidades)
@@ -12,7 +15,6 @@ pet-database/
 │   ├── 02_indexes.sql           # Índices para otimização de consultas
 │   └── 03_seeds.sql             # Dados iniciais (espécies e raças padrão)
 └── README.md                    # Documentação principal do projeto
-
 
 ## 🧩 1. Modelo Entidade-Relacionamento (MER)
 
